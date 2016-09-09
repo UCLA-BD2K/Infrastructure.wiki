@@ -1,1 +1,1 @@
-This wik
+Welcome to setting up the dev box and deploying a new project 
